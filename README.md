@@ -17,3 +17,13 @@ Open http://localhost:5173. Admin email: admin@staysphere.local
 Put files in frontend/public: photos/hotel.jpg, videos/tour.mp4, and for each room photos/room-1.jpg, videos/room-1.mp4 (number = room id).
 Use your own media or free-licence sites such as Pexels or Unsplash. Missing files are simply hidden.
 Edit frontend/src/hotel.js for the location and amenities.
+
+## Screenshots
+
+![Rooms](screenshots/rooms.png)
+
+![Hotel and location](screenshots/hotel.png)
+
+![Services](screenshots/services.png)
+
+![Admin add room](screenshots/admin.png)

@@ -1,3 +1,4 @@
+import React from 'react'
 import { useState } from 'react'
 import { LOCATION, FREE, BEDS } from './hotel'
 
@@ -56,3 +57,4 @@ export default function Chat({ stay }) {
     <button className="main" onClick={() => setOpen(!open)}>{open ? 'Close chat' : 'Ask us'}</button>
   </div>
 }
+

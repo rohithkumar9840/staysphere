@@ -1,3 +1,4 @@
+import React from 'react'
 import { useState, useEffect } from 'react'
 import { SERVICES } from './hotel'
 
@@ -23,3 +24,4 @@ export default function Services({ api, run, auth, login, today, setMsg }) {
         {auth?.role === 'ADMIN' && <> <button onClick={() => decide(r.id, 'APPROVED')}>Approve</button> <button onClick={() => decide(r.id, 'REJECTED')}>Reject</button></>}</p>)}</>}
   </>
 }
+
